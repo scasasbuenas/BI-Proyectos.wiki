@@ -1,4 +1,3 @@
-# Proyecto 1
 ## Integrantes
 Santiago Casasbuenas - 202214932\
 Manuel Gomez - xxxxxxxx\
