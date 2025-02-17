@@ -1,3 +1,5 @@
+# Información de Trabajo en Equipo
+
 ## Integrantes
 Santiago Casasbuenas - 202214932\
 Manuel Gomez - xxxxxxxx\
