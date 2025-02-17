@@ -1,6 +1,3 @@
-# Introducción
-Esta es la wiki destinada para los proyectos de Inteligencia de Negocios. 
-
 # Proyecto 1
 ## Integrantes
 Santiago Casasbuenas - 202214932\
