@@ -8,9 +8,9 @@ Juan Pablo Castro - 202222086
 ## Repartición de los 100 puntos entre los integrantes
 La distribución de los 100 puntos se basa en el compromiso en la ejecución del proyecto, la calidad de la contribución, el cumplimiento de los compromisos adquiridos y la participación equitativa en el trabajo del grupo.
 
-- **Santiago Casasbuenas**: 35 puntos  
-- **Manuel Gomez**: 35 puntos  
-- **Juan Pablo Castro**: 30 puntos  
+- **Santiago Casasbuenas**: 34 puntos  
+- **Manuel Gomez**: 33 puntos  
+- **Juan Pablo Castro**: 33 puntos  
 
 ### Puntos a mejorar para la siguiente entrega:
 1. **Mejor comunicación**: Asegurar reuniones periódicas y uso efectivo de herramientas colaborativas.  
