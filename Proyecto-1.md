@@ -16,7 +16,7 @@ La distribución de los 100 puntos se basa en el compromiso en la ejecución del
 1. **Mejor comunicación**: Asegurar reuniones periódicas y uso efectivo de herramientas colaborativas.  
 2. **Distribución equitativa del trabajo**: Verificar que la carga de trabajo sea justa y equilibrada.  
 3. **Mayor anticipación en entregables**: Evitar dejar tareas críticas para último momento.  
-4. **Revisión cruzada**: Cada integrante debe validar el trabajo de los demás para mejorar la calidad del proyecto.  
+ 
 
 ## Roles
 
