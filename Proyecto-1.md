@@ -1,7 +1,7 @@
 # ¿Cómo revisar el proyecto?
 
 ## Sección 1
-La sección 1 de este proyecto está contenida en el documento **[seccion1_documentacion.md](proyecto1/seccion1_documentacion.md)**. Este documento tiene toda la información propuesta en el canvas de los modelos de aprendizaje automático. Se puede acceder desde el navegador de archivos del repositorio y cuenta con "outline" integrado para revisar temas específicos.
+La sección 1 de este proyecto está contenida en el documento **[seccion1_documentacion.md](https://github.com/scasasbuenas/BI-Proyectos/blob/main/proyecto1/seccion1_documentacion.md)**. Este documento tiene toda la información propuesta en el canvas de los modelos de aprendizaje automático. Se puede acceder desde el navegador de archivos del repositorio y cuenta con "outline" integrado para revisar temas específicos.
 
 ## Sección 2 y 3
 Las secciones 2 y 3 del proyecto se encuentran en el archivo **seccion2y3.ipynb** este documento cuenta tanto con el entendimiento de los datos como con el modelado y la evaluación de los mismos. Acá se podrán ver los tres algorítmos escogidos por cada estudiante.
