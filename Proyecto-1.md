@@ -44,7 +44,7 @@ Se encarga de gestionar los datos que se van a usar en el proyecto y de las asig
 Se encarga de gestionar las tareas de analítica del grupo. Se encarga de verificar que los entregables cumplen con los estándares de análisis y que se tiene el “mejor modelo” según las restricciones existentes.
 
   
-### Tareas realizadas  
+## Tareas realizadas  
 Aunque se asignaron roles específicos (Líder de Proyecto, Líder de Datos y Líder de Analítica), todos los integrantes participaron activamente en cada etapa del proyecto.  
 
 **Santiago Casasbuenas (Líder de Proyecto)**  
