@@ -44,38 +44,39 @@ Se encarga de gestionar los datos que se van a usar en el proyecto y de las asig
 Se encarga de gestionar las tareas de analítica del grupo. Se encarga de verificar que los entregables cumplen con los estándares de análisis y que se tiene el “mejor modelo” según las restricciones existentes.
 
   
-- Roles y tareas realizadas  
-  - Aunque se asignaron roles específicos (Líder de Proyecto, Líder de Datos y Líder de Analítica), todos los integrantes participaron activamente en cada etapa del proyecto.  
-  - Santiago Casasbuenas (Líder de Proyecto)  
+### Tareas realizadas  
+Aunque se asignaron roles específicos (Líder de Proyecto, Líder de Datos y Líder de Analítica), todos los integrantes participaron activamente en cada etapa del proyecto.  
+
+**Santiago Casasbuenas (Líder de Proyecto)**  
     - Coordinó reuniones y estableció plazos de entrega.  
     - Supervisó la integración de los modelos y revisó la documentación final.  
-  - Manuel Gómez (Líder de Datos)  
+**Manuel Gómez (Líder de Datos)**  
     - Gestionó la limpieza y preprocesamiento de los datos.  
     - Se encargó de preparar el conjunto de datos para el entrenamiento de los modelos.  
-  - Juan Pablo Castro (Líder de Analítica)  
+**Juan Pablo Castro (Líder de Analítica)**  
     - Implementó y optimizó los modelos de Machine Learning.  
     - Evaluó métricas y realizó ajustes en los umbrales de clasificación.  
 
-- Tiempo dedicado  
+### Tiempo dedicado  
   - Preprocesamiento de datos: Aproximadamente 8 horas distribuidas entre todos los integrantes.  
   - Entrenamiento y evaluación de modelos: 10 horas en total, incluyendo ajustes de hiperparámetros y comparación de modelos.  
   - Análisis de resultados y documentación: 5 horas, considerando la redacción de reportes y la interpretación de métricas.  
   - Ajuste de umbral y optimización de métricas: 5 horas, con pruebas iterativas para encontrar el mejor balance entre precisión y recall.  
 
-- Algoritmos trabajados  
+### Algoritmos trabajados  
   - Regresión Logística: Utilizado como modelo base para la clasificación binaria de noticias.  
   - Red Neuronal: Implementada con capas densas y activación ReLU, logrando un mejor rendimiento en la clasificación de noticias falsas.  
   - Árbol de Decisión: Utilizado para comparar interpretabilidad y rendimiento con los otros modelos.  
 
-- Retos enfrentados en el proyecto  
+### Retos enfrentados en el proyecto  
   - Lematización de los datos  
     - Se presentaron problemas con la lematización, ya que algunos resultados generaban palabras sin sentido o mal transformadas.  
     - Fue necesario iterar varias veces sobre este proceso, probando diferentes librerías y configuraciones hasta lograr una transformación adecuada.  
 
-- Formas planteadas para resolver los retos  
+### Formas planteadas para resolver los retos  
   - Se probaron diferentes herramientas para lematización, incluyendo spaCy y NLTK, ajustando configuraciones hasta obtener un preprocesamiento correcto.  
   - Se realizaron validaciones manuales sobre los datos preprocesados para asegurarnos de que las palabras obtenidas fueran las esperadas.  
 
-- Uso de ChatGPT en el proceso  
+### Uso de ChatGPT en el proceso  
   - Nos ayudó a corregir errores en la lematización, sugiriendo mejores enfoques y optimizando el preprocesamiento de texto.  
   
