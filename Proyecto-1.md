@@ -46,9 +46,9 @@ Se encarga de gestionar las tareas de analítica del grupo. Se encarga de verifi
     - Evaluó métricas y realizó ajustes en los umbrales de clasificación.  
 
 - Tiempo dedicado  
-  - Preprocesamiento de datos: Aproximadamente 10 horas distribuidas entre todos los integrantes.  
-  - Entrenamiento y evaluación de modelos: 15 horas en total, incluyendo ajustes de hiperparámetros y comparación de modelos.  
-  - Análisis de resultados y documentación: 8 horas, considerando la redacción de reportes y la interpretación de métricas.  
+  - Preprocesamiento de datos: Aproximadamente 8 horas distribuidas entre todos los integrantes.  
+  - Entrenamiento y evaluación de modelos: 10 horas en total, incluyendo ajustes de hiperparámetros y comparación de modelos.  
+  - Análisis de resultados y documentación: 5 horas, considerando la redacción de reportes y la interpretación de métricas.  
   - Ajuste de umbral y optimización de métricas: 5 horas, con pruebas iterativas para encontrar el mejor balance entre precisión y recall.  
 
 - Algoritmos trabajados  
