@@ -66,6 +66,5 @@ Se encarga de gestionar las tareas de analítica del grupo. Se encarga de verifi
   - Se realizaron validaciones manuales sobre los datos preprocesados para asegurarnos de que las palabras obtenidas fueran las esperadas.  
 
 - Uso de ChatGPT en el proceso  
-  - Entrenamos un modelo específico para este proyecto, optimizando el rendimiento en la clasificación de noticias falsas.  
-  - Nos ayudaste a corregir errores en la lematización, sugiriendo mejores enfoques y optimizando el preprocesamiento de texto.  
-  - Asististe en la interpretación de métricas, ajustes de umbral y comparación entre los distintos modelos de aprendizaje automático.  
+  - Nos ayudó a corregir errores en la lematización, sugiriendo mejores enfoques y optimizando el preprocesamiento de texto.  
+  
