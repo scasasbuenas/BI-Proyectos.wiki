@@ -6,9 +6,7 @@
 
 ## Sección 3
 
-## Sección 4
-
-### Información de Trabajo en Equipo
+## Sección 4 - Trabajo en Equipo
 
 ## Integrantes
 Santiago Casasbuenas - 202214932  
