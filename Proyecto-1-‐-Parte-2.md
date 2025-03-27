@@ -2,7 +2,9 @@
 
 ## Sección 1
 
-## Sección 2 y 3
+## Sección 2
+
+## Sección 3
 
 ## Sección 4
 
