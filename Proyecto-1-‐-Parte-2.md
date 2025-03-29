@@ -4,16 +4,45 @@
 
 ## Sección 2
 
+### Usuarios finales
+
+Los usuarios finales son los integrantes del grupo académico que quiere determinar que noticias son falsas y los factores que influyen en la veracidad de una noticia. Asimismo, una persona común que quiere saber si las noticas que lee son falsas o verdaderas es un usuario final. La aplicación sirve para que los académicos puedan enfocarse realizar otras herramientas para detectar noticias falsas, y a su vez sirve como herramienta para esto mismo. Esto hace que el proceso se automatice, y la persona no tenga que revisar cada notica manualmente para revisar si el verdadera. Esto le ayuda muchísimo al usuario brindándole seguridad de que las noticias que está leyendo verdaderas y le ahorra el tiempo de filtrar manualmente las noticias falsas.
+
+### Preguntas
+
+¿Qué recursos informáticos requiere para entrenar, ejecutar, persistir el modelo analítico y desplegar la aplicación? 
+
+El usuario final solo requiere de un navegador web. Por otro lado, el programador tiene que tener el archivo .joblib del modelo, la API en FastAPI desplegada y el front desplegado con React.
+
+¿Cómo se integrará la aplicación construida a la organización, estará conectada con algún proceso del negocio o cómo se pondrá a disposición del
+usuario final? 
+
+Dado que la organización del grupo de academicos no tiene procesos establecidos, y solo se enfoca en el desarrollo de la herramienta, no se integra a la organización directamente. Sin embargo, para el usuario final, solo se tiene que desplegar el API y el front de forma que el usuario final solo tenga que ingresar la URL a su navegador para usar la heramienta. La herramienta puede ser usada como apoyo para el grupo de academicos al momento de análisar la veracidad de cualquier noticia.
+
+¿Qué riesgos tiene para el usuario final usar la aplicación construida?
+
+
 ## Sección 3
+
+###Validación de Resultados: 
+
+Para validar el funcionamiento de la aplicación y probar la facilidad de uso de la aplicación, se realizó una encuesta a 8 personas que utilizaron la aplicación. Estos fueron los resultados: 
+
+![pregunta 1](https://github.com/MrRobot138/temporalll/blob/703a98df8eb73c4857453e1d9301a9deb4d1f626/image_2025-03-29_183430809.png)
+![pregunta 2](https://github.com/MrRobot138/temporalll/blob/703a98df8eb73c4857453e1d9301a9deb4d1f626/image_2025-03-29_183447791.png)
+![pregunta 3](https://github.com/MrRobot138/temporalll/blob/703a98df8eb73c4857453e1d9301a9deb4d1f626/image_2025-03-29_183507677.png)
+![pregunta 4](https://github.com/MrRobot138/temporalll/blob/703a98df8eb73c4857453e1d9301a9deb4d1f626/image_2025-03-29_183521737.png)
+
+Los resultados muestran que en general, la aplicación es fácil de usar, entender y provee valor al usuario, dando una predicción buena para cada usuario. Se evidencia también que por lo general los usuarios estuvieron satisfechos con la aplicación y se les proveyó valor con el algoritmo predictivo y la facilidad de uso. 
 
 ## Sección 4 - Trabajo en Equipo
 
-## Integrantes
+### Integrantes
 Santiago Casasbuenas - 202214932  
 Manuel Gomez - 202020415  
 Juan Pablo Castro - 202222086  
 
-## Repartición de los 100 puntos entre los integrantes
+### Repartición de los 100 puntos entre los integrantes
 La distribución de los 100 puntos se basa en el compromiso en la ejecución del proyecto, la calidad de la contribución, el cumplimiento de los compromisos adquiridos y la participación equitativa en el trabajo del grupo.
 
 - **Santiago Casasbuenas**: 33 puntos  
@@ -26,38 +55,38 @@ La distribución de los 100 puntos se basa en el compromiso en la ejecución del
 3. **Priorización de tareas**: Priorizar las tareas críticas al inicio para buscar ayuda en caso de ser necesario.  
  
 
-## Roles
+### Roles
 
-### Líder de Proyecto e Ingeniero de datos
+#### Líder de Proyecto e Ingeniero de datos
 **Manuel Gomez**
 
-### Ingeniero de software responsable del diseño de la aplicación y resultados
+#### Ingeniero de software responsable del diseño de la aplicación y resultados
 **Juan Pablo Castro**
 
-### Ingeniero de software responsable de desarrollar la aplicación fina
+#### Ingeniero de software responsable de desarrollar la aplicación fina
 **Santiago Casasbuenas**    
 
 
   
-## Tareas realizadas  
+### Tareas realizadas  
 Para esta entrega se entregaron partes críticas a cada miembro del equipo. Manuel Gómez generó el Pipeline para usarlo en la API, Juan Pablo Castro se encargó de la construcción del API y Santiago Casasbuenas realizó el front end de la aplicación. Para controlar la calidad del trabajo cada miembro del equipo verificó el trabajo hecho por otro integrante.
  
-### Tiempo dedicado  
+#### Tiempo dedicado  
  **1. Creación de Pipeline:** La creación del Pipeline y las pruebas relacionadas al funcionamiento de este fue lo que más tomó tiempo para esta entrega. Para esta fase del proyecto se le dedicó unas 10 horas, 4 de las cuales fueron en reuniones de equipo para resolver problemas y realizar pruebas.
 
 **2. Implementación de API:** Para la creación del API se dedicaron 3 horas.
 
 **3. Desarrollo del Front:** El desarrollo del front fueron 4 horas.
 
-### Retos enfrentados en el proyecto
+#### Retos enfrentados en el proyecto
 A lo largo del proyecto se encontraron 2 retos principales.
 **1. Implementación del pipeline:** Este fue el problema principal que se encontró. Al desarrollar el pipeline se encontraron problemas en la automatización del modelo, surgiendo errores en las rutas de los archivos y en las pruebas del pipeline.
 **2. Conexión del API con el front:** A la hora de probar el API con el front, se encontraron problemas en los tipos de datos que se recibían y en los resultados finales.
 
-### Formas planteadas para resolver los retos 
+#### Formas planteadas para resolver los retos 
 Para ambos problemas se hizo una reunión con los integrantes del equipo para revisar los errores en conjunto, plantear soluciones y hacer pruebas. Al final de las reuniones se logró resolver dichos problemas y se pudo seguir con el trabajo. 
 
-### Algoritmo trabajado 
+#### Algoritmo trabajado 
 Basado en los resultados de la primera etapa se usó el algoritmo de Regresión logistica ya que este tuvo los mejores resultados con respecto a Accuracy, recall, f1 score y tiempo de entrenamiento. Para pasar este algoritmo al pipeline se crearon 3 clases, cada una cumpliendo un paso crítico en el entrenamiento del modelo. La primera clase hace toda la preparación de los datos incluyendo: remover los caracteres no ASCII, convertir a minuscula todo, remover signos de puntuación, remover numeros, remover las stopwords en español, realizar la lemantización y tokenización. La segunda clase se encarga de vectorizar los tokens con el método de TF-IDF. La última clase se encarga del entrenamineto del modelo. Este archivo es Prepipe.py y se encuentra en el path proyecto1/parte2/back/api
 
  
