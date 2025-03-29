@@ -16,45 +16,36 @@ Juan Pablo Castro - 202222086
 ## Repartición de los 100 puntos entre los integrantes
 La distribución de los 100 puntos se basa en el compromiso en la ejecución del proyecto, la calidad de la contribución, el cumplimiento de los compromisos adquiridos y la participación equitativa en el trabajo del grupo.
 
-- **Santiago Casasbuenas**: 34 puntos  
-- **Manuel Gomez**: 33 puntos  
+- **Santiago Casasbuenas**: 33 puntos  
+- **Manuel Gomez**: 34 puntos  
 - **Juan Pablo Castro**: 33 puntos  
 
 ### Puntos a mejorar para la siguiente entrega:
-1. **Mejor comunicación**: Asegurar reuniones periódicas y uso efectivo de herramientas colaborativas.  
-2. **Distribución equitativa del trabajo**: Verificar que la carga de trabajo sea justa y equilibrada.  
-3. **Mayor anticipación en entregables**: Evitar dejar tareas críticas para último momento.  
+1. **Mejor comunicación**: Asegurar reuniones periódicas y uso efectivo de herramientas colaborativas.    
+2. **Mayor anticipación en entregables**: Evitar dejar tareas críticas para último momento.
+3. **Priorización de tareas**: Priorizar las tareas críticas al inicio para buscar ayuda en caso de ser necesario.  
  
 
 ## Roles
 
-### Líder de Proyecto
+### Líder de Proyecto e Ingeniero de datos
 **Manuel Gomez**
 
-### Ingeniero de Datos
+### Ingeniero de software responsable del diseño de la aplicación y resultados
 **Juan Pablo Castro**
 
-### Ingeniero de Software
+### Ingeniero de software responsable de desarrollar la aplicación fina
 **Santiago Casasbuenas**    
 
 
   
 ## Tareas realizadas  
-Aunque se asignaron roles específicos (Líder de Proyecto, Líder de Datos y Líder de Analítica), todos los integrantes participaron activamente en cada etapa del proyecto.  
-
-    
-**Manuel Gómez (Líder del Proyecto)**  
-
-**Juan Pablo Castro (Ingeniero de Datos)**   
-
-**Santiago Casasbuenas (Ingeniero de Software)** 
-
-
-### Tiempo dedicado  
+Para esta entrega se entregaron partes críticas a cada miembro del equipo. Manuel Gómez generó el Pipeline para usarlo en la API, Juan Pablo Castro se encargó de la construcción del API y Santiago Casasbuenas realizó el front end de la aplicación. Para controlar la calidad del trabajo cada miembro del equipo verificó el trabajo hecho por otro integrante.
  
+### Tiempo dedicado  
+ **1. Creación de Pipeline:** La creación del Pipeline y las pruebas relacionadas al funcionamiento de este fue lo que más tomó tiempo para esta entrega. Para esta fase del proyecto se le dedicó unas 10 horas, 4 de las cuales fueron en reuniones de equipo para resolver problemas y realizar pruebas.
 
-### Algoritmos trabajados  
-
+2. 
 
 ### Retos enfrentados en el proyecto  
 
