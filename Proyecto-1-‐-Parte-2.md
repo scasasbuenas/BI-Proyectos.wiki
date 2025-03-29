@@ -45,14 +45,20 @@ Para esta entrega se entregaron partes críticas a cada miembro del equipo. Manu
 ### Tiempo dedicado  
  **1. Creación de Pipeline:** La creación del Pipeline y las pruebas relacionadas al funcionamiento de este fue lo que más tomó tiempo para esta entrega. Para esta fase del proyecto se le dedicó unas 10 horas, 4 de las cuales fueron en reuniones de equipo para resolver problemas y realizar pruebas.
 
-2. 
+**2. Implementación de API:** Para la creación del API se dedicaron 3 horas.
 
-### Retos enfrentados en el proyecto  
+**3. Desarrollo del Front:** El desarrollo del front fueron 4 horas.
 
+### Retos enfrentados en el proyecto
+A lo largo del proyecto se encontraron 2 retos principales.
+**1. Implementación del pipeline:** Este fue el problema principal que se encontró. Al desarrollar el pipeline se encontraron problemas en la automatización del modelo, surgiendo errores en las rutas de los archivos y en las pruebas del pipeline.
+**2. Conexión del API con el front:** A la hora de probar el API con el front, se encontraron problemas en los tipos de datos que se recibían y en los resultados finales.
 
-### Formas planteadas para resolver los retos  
+### Formas planteadas para resolver los retos 
+Para ambos problemas se hizo una reunión con los integrantes del equipo para revisar los errores en conjunto, plantear soluciones y hacer pruebas. Al final de las reuniones se logró resolver dichos problemas y se pudo seguir con el trabajo. 
 
+### Algoritmo trabajado 
+Basado en los resultados de la primera etapa se usó el algoritmo de Regresión logistica ya que este tuvo los mejores resultados con respecto a Accuracy, recall, f1 score y tiempo de entrenamiento. Para pasar este algoritmo al pipeline se crearon 3 clases, cada una cumpliendo un paso crítico en el entrenamiento del modelo. La primera clase hace toda la preparación de los datos incluyendo: remover los caracteres no ASCII, convertir a minuscula todo, remover signos de puntuación, remover numeros, remover las stopwords en español, realizar la lemantización y tokenización. La segunda clase se encarga de vectorizar los tokens con el método de TF-IDF. La última clase se encarga del entrenamineto del modelo. Este archivo es Prepipe.py y se encuentra en el path proyecto1/parte2/back/api
 
-### Uso de ChatGPT en el proceso  
  
   
