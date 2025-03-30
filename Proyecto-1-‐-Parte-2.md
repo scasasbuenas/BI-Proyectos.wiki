@@ -1,21 +1,28 @@
 # ¿Cómo revisar el proyecto?
 
+En la wiki está la documentación por sección desarrollada. 
+
+### **Ejecución de código:** 
+**1. Correr back:** Para correr el back hay que abrir una terminal desde el proyecto y llegar al siguiente path: BI-Proyectos\proyecto1\parte2\back\api. Cuando se esté en el path se debe de correr el siguiente comando: python -m uvicorn main:app --reload. En caso de tener errores se debe de correr este comando antes del anterior: pip install fastapi --force.
+
+**2. Correr el front:** Para correr el front se debe de abrir una terminal nueva y llegar al siguiente path: BI-Proyectos\proyecto1\parte2\deception. Cuando se esté en el path especificado se debe de correr el siguiente comando: npm start. En caso de tener errores se debe de correr este comando antes del anterior: npm install.
+
 ## Sección 1
 ### 1. Selección del Modelo
 
-Durante la primera etapa del proyecto se evaluaron múltiples algoritmos de clasificación. Se seleccionó **Regresión Logística** como modelo final debido a que presentó los mejores resultados en métricas como *accuracy*, *recall*, *f1-score* y *tiempo de entrenamiento*.
+Durante la primera etapa del proyecto se evaluaron múltiples algoritmos de clasificación. Se seleccionó Regresión Logística como modelo final debido a que presentó los mejores resultados en métricas como accuracy, recall, f1-score y tiempo de entrenamiento.
 
 ---
 
 ### 2. Diseño del Pipeline
 
-Para implementar un pipeline robusto y reutilizable, se crearon **tres clases**, cada una encargada de una etapa crítica en el procesamiento de datos. Estas clases se encuentran en el archivo `Prepipe.py`, ubicado en el path `proyecto1/parte2/back/Pipeline`.
+Para implementar un pipeline robusto y reutilizable, se crearon tres clases, cada una encargada de una etapa crítica en el procesamiento de datos. Estas clases se encuentran en el archivo `Prepipe.py`, ubicado en el path `proyecto1/parte2/back/Pipeline`.
 
 ---
 
 ### 3. Preprocesamiento de Texto (`Clean`)
 
-La clase `Clean` realiza una limpieza del texto en las columnas `Titulo` y `Descripcion`. Las transformaciones aplicadas incluyen:
+La clase `Clean` realiza una limpieza del texto en las columnas Titulo y Descripcion. Las transformaciones aplicadas incluyen:
 
 - Eliminación de caracteres no ASCII.
 - Conversión de texto a minúsculas.
@@ -30,13 +37,13 @@ El resultado de esta clase son dos nuevas columnas: `Titulo_Normalizado` y `Desc
 
 ### 4. Vectorización de Texto (`Vectorize`)
 
-La clase `Vectorize` convierte el texto normalizado en representaciones numéricas usando el método **TF-IDF**. Se utilizan dos vectorizadores separados: uno para el título y otro para la descripción. Ambas representaciones se combinan con `hstack`, generando una matriz dispersa optimizada para el entrenamiento de modelos.
+La clase `Vectorize` convierte el texto normalizado en representaciones numéricas usando el método TF-IDF. Se utilizan dos vectorizadores separados: uno para el título y otro para la descripción. Ambas representaciones se combinan con hstack, generando una matriz dispersa optimizada para el entrenamiento de modelos.
 
 ---
 
-### 5. Entrenamiento del Modelo (`Model`)
+### 5. Entrenamiento del Modelo (Model)
 
-La clase `Model` entrena el clasificador de regresión logística. Se realiza una partición de los datos con `train_test_split` (80% entrenamiento, 20% prueba), y se ajusta el modelo con los vectores generados. Posteriormente, se calculan las métricas de desempeño:
+La clase Model entrena el clasificador de regresión logística. Se realiza una partición de los datos con train_test_split (80% entrenamiento, 20% prueba), y se ajusta el modelo con los vectores generados. Posteriormente, se calculan las métricas de desempeño:
 
 - Matriz de confusión.
 - Accuracy.
@@ -49,7 +56,7 @@ La clase `Model` entrena el clasificador de regresión logística. Se realiza un
 
 ### 6. Construcción del Pipeline
 
-El archivo `Pipeline.py` importa las tres clases anteriores, carga el dataset `fake_news_spanish.csv`, selecciona las columnas relevantes y ejecuta el pipeline completo. Finalmente, el modelo entrenado se guarda en el archivo `model.joblib` dentro de la carpeta `assets` utilizando `joblib`.
+El archivo `Pipeline.py` importa las tres clases anteriores, carga el dataset fake_news_spanish.csv, selecciona las columnas relevantes y ejecuta el pipeline completo. Finalmente, el modelo entrenado se guarda en el archivo `model.joblib` dentro de la carpeta `assets` utilizando joblib.
 
 ## Sección 2
 
