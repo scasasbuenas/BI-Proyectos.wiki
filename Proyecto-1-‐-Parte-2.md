@@ -1,6 +1,55 @@
 # ¿Cómo revisar el proyecto?
 
 ## Sección 1
+### 1. Selección del Modelo
+
+Durante la primera etapa del proyecto se evaluaron múltiples algoritmos de clasificación. Se seleccionó **Regresión Logística** como modelo final debido a que presentó los mejores resultados en métricas como *accuracy*, *recall*, *f1-score* y *tiempo de entrenamiento*.
+
+---
+
+### 2. Diseño del Pipeline
+
+Para implementar un pipeline robusto y reutilizable, se crearon **tres clases**, cada una encargada de una etapa crítica en el procesamiento de datos. Estas clases se encuentran en el archivo `Prepipe.py`, ubicado en el path `proyecto1/parte2/back/Pipeline`.
+
+---
+
+### 3. Preprocesamiento de Texto (`Clean`)
+
+La clase `Clean` realiza una limpieza del texto en las columnas `Titulo` y `Descripcion`. Las transformaciones aplicadas incluyen:
+
+- Eliminación de caracteres no ASCII.
+- Conversión de texto a minúsculas.
+- Eliminación de signos de puntuación y números.
+- Remoción de stopwords en español.
+- Tokenización mediante `RegexpTokenizer`.
+- Aplicación de **stemming** y **lemmatización** para normalización de palabras.
+
+El resultado de esta clase son dos nuevas columnas: `Titulo_Normalizado` y `Descripcion_Normalizada`.
+
+---
+
+### 4. Vectorización de Texto (`Vectorize`)
+
+La clase `Vectorize` convierte el texto normalizado en representaciones numéricas usando el método **TF-IDF**. Se utilizan dos vectorizadores separados: uno para el título y otro para la descripción. Ambas representaciones se combinan con `hstack`, generando una matriz dispersa optimizada para el entrenamiento de modelos.
+
+---
+
+### 5. Entrenamiento del Modelo (`Model`)
+
+La clase `Model` entrena el clasificador de regresión logística. Se realiza una partición de los datos con `train_test_split` (80% entrenamiento, 20% prueba), y se ajusta el modelo con los vectores generados. Posteriormente, se calculan las métricas de desempeño:
+
+- Matriz de confusión.
+- Accuracy.
+- F1-score.
+- Precision.
+- Recall.
+- Reporte de clasificación completo.
+
+---
+
+### 6. Construcción del Pipeline
+
+El archivo `Pipeline.py` importa las tres clases anteriores, carga el dataset `fake_news_spanish.csv`, selecciona las columnas relevantes y ejecuta el pipeline completo. Finalmente, el modelo entrenado se guarda en el archivo `model.joblib` dentro de la carpeta `assets` utilizando `joblib`.
 
 ## Sección 2
 
