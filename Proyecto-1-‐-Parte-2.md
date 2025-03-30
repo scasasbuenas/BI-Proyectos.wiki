@@ -1,6 +1,6 @@
 # Video de explicación front
 
-Enlace a video [aquí](https://uniandes-my.sharepoint.com/personal/s_casasbuenas_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fs%5Fcasasbuenas%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FLlamada%20con%20Juan%20y%201%20m%C3%A1s%2D20250329%5F200600%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7b648e04%2Da5f7%2D4c47%2D87d2%2D9310b04e422e)aquí
+Enlace a video [aquí](https://uniandes-my.sharepoint.com/personal/s_casasbuenas_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fs%5Fcasasbuenas%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FLlamada%20con%20Juan%20y%201%20m%C3%A1s%2D20250329%5F200600%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7b648e04%2Da5f7%2D4c47%2D87d2%2D9310b04e422e)
 
 # ¿Cómo revisar el proyecto?
 
